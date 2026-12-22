@@ -33,6 +33,7 @@ https://www.nsloon.com/openloon/import?rules=https://raw.githubusercontent.com/o
 | 分类 | 规则数 | 规则链接 |
 | --- | ---: | --- |
 | MuseAI（人工智能 Muse AI） | 4 | [一键导入](https://www.nsloon.com/openloon/import?rules=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/MuseAI.lsr) · [Raw](https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/MuseAI.lsr) |
+| SecurityCamera（安防监控与 P2P） | 18 | [一键导入](https://www.nsloon.com/openloon/import?rules=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/SecurityCamera.lsr) · [Raw](https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/SecurityCamera.lsr) |
 | HonorOfKings（国外版王者荣耀） | 5 | [一键导入](https://www.nsloon.com/openloon/import?rules=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/HonorOfKings.lsr) · [Raw](https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/HonorOfKings.lsr) |
 
 ## 规则目录

@@ -1,0 +1,27 @@
+#!name=SecurityCamera
+#!desc=安防监控与 P2P（大华云连 / 水星安防 / 移动千里眼）分流规则，导入时请选择需要的策略（建议 DIRECT）
+#!author=outuoni
+#!homepage=https://github.com/outuoni/loon-rule
+#!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/SecurityCamera.lsr
+#############################################
+# 个人自建规则，规则总数：18
+#############################################
+
+DOMAIN-SUFFIX,dahuayunlian.com
+DOMAIN-SUFFIX,dolynk.com
+DOMAIN-SUFFIX,dahuatech.com
+DOMAIN-SUFFIX,dahuasecurity.com
+DOMAIN-SUFFIX,easy4ip.com
+DOMAIN-SUFFIX,easy4ipcloud.com
+DOMAIN-SUFFIX,lechange.cn
+DOMAIN-SUFFIX,lechange.com
+DOMAIN-KEYWORD,dahua
+DOMAIN-SUFFIX,mercurycom.com.cn
+DOMAIN-SUFFIX,mercurycloud.com.cn
+DOMAIN-SUFFIX,melogin.cn
+DOMAIN-SUFFIX,tplinkcloud.com.cn
+DOMAIN-KEYWORD,mercury
+DOMAIN-SUFFIX,andmu.cn
+DOMAIN-SUFFIX,10086.cn
+DOMAIN-SUFFIX,cmvideo.cn
+DOMAIN-KEYWORD,qianliyan
