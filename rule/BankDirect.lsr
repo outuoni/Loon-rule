@@ -1,0 +1,20 @@
+#!name=BankDirect
+#!desc=金融银行分流规则，导入时请选择需要的策略（建议 DIRECT）
+#!author=outuoni
+#!homepage=https://github.com/outuoni/loon-rule
+#!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/BankDirect.lsr
+#############################################
+# 个人自建规则，规则总数：11
+#############################################
+
+DOMAIN-SUFFIX,icbc.com.cn
+DOMAIN-SUFFIX,ceb.com
+DOMAIN-SUFFIX,boc.cn
+DOMAIN-SUFFIX,ccb.com
+DOMAIN-SUFFIX,bocom.com
+DOMAIN-SUFFIX,cmbchina.com
+DOMAIN-SUFFIX,cmbchina.com.cn
+DOMAIN-SUFFIX,spdb.com.cn
+DOMAIN-SUFFIX,cmcc.com
+DOMAIN-SUFFIX,pbccrc.org.cn
+DOMAIN-SUFFIX,pbcccrc.com

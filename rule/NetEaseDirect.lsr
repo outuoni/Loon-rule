@@ -1,0 +1,21 @@
+#!name=NetEaseDirect
+#!desc=网易系分流规则，导入时请选择需要的策略（建议 DIRECT）
+#!author=outuoni
+#!homepage=https://github.com/outuoni/loon-rule
+#!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/NetEaseDirect.lsr
+#############################################
+# 个人自建规则，规则总数：12
+#############################################
+
+DOMAIN-SUFFIX,163.com
+DOMAIN-SUFFIX,126.com
+DOMAIN-SUFFIX,126.net
+DOMAIN-SUFFIX,163yun.com
+DOMAIN-SUFFIX,netease.com
+DOMAIN-SUFFIX,nd.net
+DOMAIN-SUFFIX,wangyin.com
+DOMAIN-SUFFIX,ym.163.com
+DOMAIN-SUFFIX,163music.com
+DOMAIN-SUFFIX,ym.qq.com
+DOMAIN-SUFFIX,163yunmusic.com
+DOMAIN-SUFFIX,cloudmusic.com

@@ -1,0 +1,23 @@
+#!name=BaiduDirect
+#!desc=百度系分流规则，导入时请选择需要的策略（建议 DIRECT）
+#!author=outuoni
+#!homepage=https://github.com/outuoni/loon-rule
+#!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/BaiduDirect.lsr
+#############################################
+# 个人自建规则，规则总数：14
+#############################################
+
+DOMAIN-SUFFIX,baidu.com
+DOMAIN-SUFFIX,baidubcr.com
+DOMAIN-SUFFIX,baiducontent.com
+DOMAIN-SUFFIX,baidupcs.com
+DOMAIN-SUFFIX,bdimg.com
+DOMAIN-SUFFIX,bdstatic.com
+DOMAIN-SUFFIX,duoshuo.com
+DOMAIN-SUFFIX,hao123.com
+DOMAIN-SUFFIX,erbao.com
+DOMAIN-SUFFIX,xmcdn.com
+DOMAIN-SUFFIX,duapps.com
+DOMAIN-SUFFIX,duiba.com.cn
+DOMAIN-SUFFIX,duzhe.net
+DOMAIN-SUFFIX,haokan.com

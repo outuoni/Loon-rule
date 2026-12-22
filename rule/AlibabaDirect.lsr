@@ -1,0 +1,23 @@
+#!name=AlibabaDirect
+#!desc=阿里生态分流规则，导入时请选择需要的策略（建议 DIRECT）
+#!author=outuoni
+#!homepage=https://github.com/outuoni/loon-rule
+#!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/AlibabaDirect.lsr
+#############################################
+# 个人自建规则，规则总数：14
+#############################################
+
+DOMAIN-SUFFIX,taobao.com
+DOMAIN-SUFFIX,tmall.com
+DOMAIN-SUFFIX,tmall.hk
+DOMAIN-SUFFIX,taobaocdn.com
+DOMAIN-SUFFIX,tb.cn
+DOMAIN-SUFFIX,aliyun.com
+DOMAIN-SUFFIX,aliyuncs.com
+DOMAIN-SUFFIX,alicdn.com
+DOMAIN-SUFFIX,alicloudccp.com
+DOMAIN-SUFFIX,alibaba.com
+DOMAIN-SUFFIX,alibabagroup.com
+DOMAIN-SUFFIX,aliexpress.com
+DOMAIN-SUFFIX,1688.com
+DOMAIN-SUFFIX,kuailiu.com

@@ -1,0 +1,18 @@
+#!name=MusicDirect
+#!desc=音乐与流媒体分流规则，导入时请选择需要的策略（建议 DIRECT）
+#!author=outuoni
+#!homepage=https://github.com/outuoni/loon-rule
+#!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/MusicDirect.lsr
+#############################################
+# 个人自建规则，规则总数：9
+#############################################
+
+DOMAIN-SUFFIX,qmusic.cn
+DOMAIN-SUFFIX,qqmusic.com
+DOMAIN-SUFFIX,kgmusic.com
+DOMAIN-SUFFIX,kwmusic.com
+DOMAIN-SUFFIX,wav.tv
+DOMAIN-SUFFIX,music.migu.cn
+DOMAIN-SUFFIX,migu.cn
+DOMAIN-SUFFIX,flac.com
+DOMAIN-SUFFIX,sqtw.com

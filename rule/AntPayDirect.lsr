@@ -1,0 +1,21 @@
+#!name=AntPayDirect
+#!desc=支付蚂蚁分流规则，导入时请选择需要的策略（建议 DIRECT）
+#!author=outuoni
+#!homepage=https://github.com/outuoni/loon-rule
+#!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/AntPayDirect.lsr
+#############################################
+# 个人自建规则，规则总数：12
+#############################################
+
+DOMAIN-SUFFIX,alipay.com
+DOMAIN-SUFFIX,alipayobjects.com
+DOMAIN-SUFFIX,antfin.com
+DOMAIN-SUFFIX,antgroup.com
+DOMAIN-SUFFIX,mybank.cn
+DOMAIN-SUFFIX,zhbao.com
+DOMAIN-SUFFIX,yuebao.com
+DOMAIN-SUFFIX,zhimacredit.com
+DOMAIN-SUFFIX,jiebei.com
+DOMAIN-SUFFIX,huabei.com
+DOMAIN-SUFFIX,antfortune.com
+DOMAIN-SUFFIX,ele.me

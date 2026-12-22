@@ -1,0 +1,25 @@
+#!name=TencentDirect
+#!desc=腾讯生态分流规则，导入时请选择需要的策略（建议 DIRECT）
+#!author=outuoni
+#!homepage=https://github.com/outuoni/loon-rule
+#!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/TencentDirect.lsr
+#############################################
+# 个人自建规则，规则总数：16
+#############################################
+
+DOMAIN-SUFFIX,tencent.com
+DOMAIN-SUFFIX,qq.com
+DOMAIN-SUFFIX,weixin.com
+DOMAIN-SUFFIX,wechat.com
+DOMAIN-SUFFIX,wechatimg.com
+DOMAIN-SUFFIX,tenpay.com
+DOMAIN-SUFFIX,foxmail.com
+DOMAIN-SUFFIX,qqimg.com
+DOMAIN-SUFFIX,gtimg.com
+DOMAIN-SUFFIX,qlogo.cn
+DOMAIN-SUFFIX,qzone.cn
+DOMAIN-SUFFIX,microsoft.com
+DOMAIN-SUFFIX,appswe.tn
+DOMAIN-SUFFIX,weiyun.com
+DOMAIN-SUFFIX,vqq.com
+DOMAIN-SUFFIX,myapp.com

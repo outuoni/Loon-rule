@@ -1,0 +1,23 @@
+#!name=SichuanDirect
+#!desc=四川本地运营商分流规则，导入时请选择需要的策略（建议 DIRECT）
+#!author=outuoni
+#!homepage=https://github.com/outuoni/loon-rule
+#!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/SichuanDirect.lsr
+#############################################
+# 个人自建规则，规则总数：14
+#############################################
+
+DOMAIN-SUFFIX,sichuan.com
+DOMAIN-SUFFIX,sc.chinaz.com
+DOMAIN-SUFFIX,sc10000.com
+DOMAIN-SUFFIX,sc10086.com
+DOMAIN-SUFFIX,sc10010.com
+DOMAIN-SUFFIX,sc10099.com
+DOMAIN-SUFFIX,sccninfo.com
+DOMAIN-SUFFIX,sc163.com
+DOMAIN-SUFFIX,sc126.com
+DOMAIN-SUFFIX,scnet.cn
+DOMAIN-SUFFIX,cdcb.cn
+DOMAIN-SUFFIX,cdcb.com
+DOMAIN-SUFFIX,sctv.com
+DOMAIN-SUFFIX,sichuancable.com

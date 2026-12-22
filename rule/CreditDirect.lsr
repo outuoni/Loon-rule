@@ -1,0 +1,17 @@
+#!name=CreditDirect
+#!desc=企业征信查询分流规则，导入时请选择需要的策略（建议 DIRECT）
+#!author=outuoni
+#!homepage=https://github.com/outuoni/loon-rule
+#!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/CreditDirect.lsr
+#############################################
+# 个人自建规则，规则总数：8
+#############################################
+
+DOMAIN-SUFFIX,qichacha.com
+DOMAIN-SUFFIX,tianyancha.com
+DOMAIN-SUFFIX,qixin.com
+DOMAIN-SUFFIX,gongshang.gov.cn
+DOMAIN-SUFFIX,gsxt.gov.cn
+DOMAIN-SUFFIX,szcredit.org.cn
+DOMAIN-SUFFIX,pycredit.cn
+DOMAIN-SUFFIX,qichaxia.com
