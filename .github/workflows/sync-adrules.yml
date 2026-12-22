@@ -1,0 +1,36 @@
+name: Sync adrules
+on:
+  schedule:
+    - cron: "17 20 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/sync-adrules.yml"
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch adrules
+        run: |
+          python3 - << 'PY'
+          import urllib.request, datetime
+          url = "https://adrules.top/adrules.list"
+          text = urllib.request.urlopen(url, timeout=60).read().decode("utf-8", "ignore")
+          rules = [l.strip() for l in text.splitlines() if l.strip() and not l.startswith("#")]
+          rules = list(dict.fromkeys(rules))
+          assert len(rules) > 50000, len(rules)
+          today = datetime.date.today().isoformat()
+          head = "#!name=adrules\n#!desc=adrules 广告拦截规则，导入时请选择需要的策略（建议 REJECT/广告拦截）\n#!author=outuoni\n#!homepage=https://github.com/outuoni/loon-rule\n#!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/adrules.lsr\n#############################################\n# 个人自建镜像，规则总数：" + str(len(rules)) + "\n# 来源：https://adrules.top/adrules.list\n# 同步日期：" + today + "（GitHub Actions 每日自动同步）\n#############################################\n\n"
+          open("rule/adrules.lsr", "w").write(head + "\n".join(rules) + "\n")
+          print(len(rules))
+          PY
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add rule/adrules.lsr
+          git diff --cached --quiet || git commit -m "Sync adrules mirror"
+          git push
