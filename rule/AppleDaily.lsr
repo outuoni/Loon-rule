@@ -1,0 +1,44 @@
+#!name=AppleDaily
+#!desc=Loon 分流规则 AppleDaily，由上游 ios_rule_script 合并重建，导入时请选择需要的策略
+#!author=blackmatrix7
+#!homepage=https://github.com/blackmatrix7/ios_rule_script
+#!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/AppleDaily.lsr
+#!date=2024-01-08 15:59:59
+#############################################
+# 来源：blackmatrix7/ios_rule_script（GPL-2.0）
+# 参考：luestr/ShuntRules 的合并方式，将域名规则与关键词/USER-AGENT/IP 规则合并为一份文件
+# 规则总数：32
+#############################################
+
+DOMAIN-SUFFIX,appledaily.com
+DOMAIN-SUFFIX,appledaily.com.hk
+DOMAIN-SUFFIX,appledaily.com.tw
+DOMAIN-SUFFIX,appledaily.hk
+DOMAIN-SUFFIX,applefruity.com
+DOMAIN-SUFFIX,applehealth.com.hk
+DOMAIN-SUFFIX,atnext.com
+DOMAIN-SUFFIX,bestmallawards.com
+DOMAIN-SUFFIX,deluxe.com.hk
+DOMAIN-SUFFIX,eracom.com.tw
+DOMAIN-SUFFIX,next.hk
+DOMAIN-SUFFIX,nextdigital.com.hk
+DOMAIN-SUFFIX,nextdigital.com.tw
+DOMAIN-SUFFIX,nextfilm.com.hk
+DOMAIN-SUFFIX,nextmag.com.tw
+DOMAIN-SUFFIX,nextmedia.com
+DOMAIN-SUFFIX,nextmedia.com.tw
+DOMAIN-SUFFIX,nextmgz.com
+DOMAIN-SUFFIX,nextplus.com.hk
+DOMAIN-SUFFIX,nexttv.com.tw
+DOMAIN-SUFFIX,nextwork.com.hk
+DOMAIN-SUFFIX,nextwork.com.tw
+DOMAIN-SUFFIX,nextwork.hk
+DOMAIN-SUFFIX,nextwork.tw
+DOMAIN-SUFFIX,nxtdig.com.hk
+DOMAIN-SUFFIX,nxtdig.com.tw
+DOMAIN-SUFFIX,omoplanet.com
+DOMAIN-SUFFIX,privilege.hk
+DOMAIN-SUFFIX,privilege.tw
+DOMAIN-SUFFIX,sharpdaily.tw
+DOMAIN-SUFFIX,tomonews.net
+DOMAIN-SUFFIX,twnextdigital.com

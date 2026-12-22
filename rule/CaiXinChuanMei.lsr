@@ -1,0 +1,36 @@
+#!name=CaiXinChuanMei
+#!desc=Loon 分流规则 CaiXinChuanMei，由上游 ios_rule_script 合并重建，导入时请选择需要的策略
+#!author=blackmatrix7
+#!homepage=https://github.com/blackmatrix7/ios_rule_script
+#!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/CaiXinChuanMei.lsr
+#!date=2025-06-06 09:17:32
+#############################################
+# 来源：blackmatrix7/ios_rule_script（GPL-2.0）
+# 参考：luestr/ShuntRules 的合并方式，将域名规则与关键词/USER-AGENT/IP 规则合并为一份文件
+# 规则总数：24
+#############################################
+
+DOMAIN-SUFFIX,caing.cn
+DOMAIN-SUFFIX,caing.com
+DOMAIN-SUFFIX,caixin.com
+DOMAIN-SUFFIX,caixinmedia.cn
+DOMAIN-SUFFIX,caixinmedia.com
+DOMAIN-SUFFIX,caixinmedia.com.cn
+DOMAIN-SUFFIX,caixinonline.com
+DOMAIN-SUFFIX,healthpoint.cn
+DOMAIN-SUFFIX,healthpoint.com.cn
+DOMAIN-SUFFIX,icaing.cn
+DOMAIN-SUFFIX,jianhangcaifu.com
+DOMAIN-SUFFIX,lifetmt.cn
+DOMAIN-SUFFIX,lifetmt.com
+DOMAIN-SUFFIX,lifetmt.com.cn
+DOMAIN-SUFFIX,lifetmt.net
+DOMAIN-SUFFIX,lifetmt.org
+DOMAIN-SUFFIX,weinews.cn
+DOMAIN-SUFFIX,weinews.com.cn
+DOMAIN-SUFFIX,whyenjoy.com
+DOMAIN-SUFFIX,whyenjoy.com.cn
+DOMAIN-SUFFIX,wusuobuneng.cn
+DOMAIN-SUFFIX,wusuobuneng.com
+DOMAIN-SUFFIX,wusuobuneng.com.cn
+DOMAIN-SUFFIX,wusuobuneng.org
