@@ -723,3 +723,7 @@ https://www.nsloon.com/openloon/import?rules=https://raw.githubusercontent.com/o
 | 0666 | ifanr | 34 | [一键导入](https://www.nsloon.com/openloon/import?rules=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/ifanr.lsr) · [Raw](https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/ifanr.lsr) |
 | 0667 | myTVSUPER | 7 | [一键导入](https://www.nsloon.com/openloon/import?rules=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/myTVSUPER.lsr) · [Raw](https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/myTVSUPER.lsr) |
 | 0668 | zhanqi | 1 | [一键导入](https://www.nsloon.com/openloon/import?rules=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/zhanqi.lsr) · [Raw](https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/zhanqi.lsr) |
+
+## 插件镜像
+
+另镜像了 fmz200/wool_scripts 的 Loon 去广告插件（727 个拆分插件 + 6 个合集，GPL-3.0），索引与一键导入见 [plugin/README.md](plugin/README.md)。
