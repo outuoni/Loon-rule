@@ -4,7 +4,7 @@
 #!homepage=https://github.com/outuoni/loon-rule
 #!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/TencentDirect.lsr
 #############################################
-# 个人自建规则，规则总数：16
+# 个人自建规则，规则总数：15
 #############################################
 
 DOMAIN-SUFFIX,tencent.com
@@ -18,7 +18,6 @@ DOMAIN-SUFFIX,qqimg.com
 DOMAIN-SUFFIX,gtimg.com
 DOMAIN-SUFFIX,qlogo.cn
 DOMAIN-SUFFIX,qzone.cn
-DOMAIN-SUFFIX,microsoft.com
 DOMAIN-SUFFIX,appswe.tn
 DOMAIN-SUFFIX,weiyun.com
 DOMAIN-SUFFIX,vqq.com
