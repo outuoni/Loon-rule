@@ -28,6 +28,13 @@ https://www.nsloon.com/openloon/import?rules=https://raw.githubusercontent.com/o
 
 注：`Advertising` 与 `AdvertisingTest` 单文件过大，拆分为 4 个部分（`.part1.lsr` 至 `.part4.lsr`），导入时请将各部分都添加并选择相同策略。
 
+## 个人自建规则
+
+| 分类 | 规则数 | 规则链接 |
+| --- | ---: | --- |
+| MuseAI（人工智能 Muse AI） | 4 | [一键导入](https://www.nsloon.com/openloon/import?rules=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/MuseAI.lsr) · [Raw](https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/MuseAI.lsr) |
+| HonorOfKings（国外版王者荣耀） | 5 | [一键导入](https://www.nsloon.com/openloon/import?rules=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/HonorOfKings.lsr) · [Raw](https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/HonorOfKings.lsr) |
+
 ## 规则目录
 
 | # | 分类 | 规则数 | 规则链接 |

@@ -1,0 +1,13 @@
+#!name=MuseAI
+#!desc=人工智能 Muse AI（muse.ai / Meta AI）分流规则，导入时请选择需要的策略
+#!author=outuoni
+#!homepage=https://github.com/outuoni/loon-rule
+#!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/MuseAI.lsr
+#############################################
+# 个人自建规则，规则总数：4
+#############################################
+
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,fbcdn.net

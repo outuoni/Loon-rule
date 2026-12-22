@@ -1,0 +1,14 @@
+#!name=HonorOfKings
+#!desc=国外版王者荣耀（Honor of Kings 国际服）分流规则，导入时请选择需要的策略
+#!author=outuoni
+#!homepage=https://github.com/outuoni/loon-rule
+#!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/HonorOfKings.lsr
+#############################################
+# 个人自建规则，规则总数：5
+#############################################
+
+DOMAIN-SUFFIX,honorofkings.com
+DOMAIN-SUFFIX,hok.com
+DOMAIN-SUFFIX,levelinfinite.com
+DOMAIN-SUFFIX,intlgame.com
+DOMAIN-SUFFIX,proximabeta.com
