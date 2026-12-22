@@ -1,0 +1,41 @@
+#!name=NGAA
+#!desc=Loon 分流规则 NGAA，由上游 ios_rule_script 合并重建，导入时请选择需要的策略
+#!author=blackmatrix7
+#!homepage=https://github.com/blackmatrix7/ios_rule_script
+#!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/NGAA.lsr
+#!date=2025-06-06 09:17:37
+#############################################
+# 来源：blackmatrix7/ios_rule_script（GPL-2.0）
+# 参考：luestr/ShuntRules 的合并方式，将域名规则与关键词/USER-AGENT/IP 规则合并为一份文件
+# 规则总数：29
+#############################################
+
+DOMAIN-SUFFIX,chinagslb.cn
+DOMAIN-SUFFIX,chinagslb.com
+DOMAIN-SUFFIX,chinagslb.net
+DOMAIN-SUFFIX,cngslb.cn
+DOMAIN-SUFFIX,cngslb.com
+DOMAIN-SUFFIX,cngslb.net
+DOMAIN-SUFFIX,ispcache.cn
+DOMAIN-SUFFIX,ispcache.net
+DOMAIN-SUFFIX,kuaifan.shop
+DOMAIN-SUFFIX,ngaa.cn
+DOMAIN-SUFFIX,ngaa.com.cn
+DOMAIN-SUFFIX,ngaa.info
+DOMAIN-SUFFIX,ngaa.net.cn
+DOMAIN-SUFFIX,ngaa.org.cn
+DOMAIN-SUFFIX,ngaa.shop
+DOMAIN-SUFFIX,ngaa.top
+DOMAIN-SUFFIX,ngaacdn.cn
+DOMAIN-SUFFIX,ngaacdn.com
+DOMAIN-SUFFIX,ngaacdn.net
+DOMAIN-SUFFIX,ngaagslb.cn
+DOMAIN-SUFFIX,ngaagslb.com
+DOMAIN-SUFFIX,ngaagslb.net
+DOMAIN-SUFFIX,sinocache.cn
+DOMAIN-SUFFIX,sinocache.com.cn
+DOMAIN-SUFFIX,sinocache.net
+DOMAIN-SUFFIX,sinogslb.cn
+DOMAIN-SUFFIX,sinogslb.com
+DOMAIN-SUFFIX,sinogslb.net
+DOMAIN-SUFFIX,speedin.shop

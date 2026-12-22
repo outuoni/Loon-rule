@@ -1,0 +1,25 @@
+#!name=LianMeng
+#!desc=Loon 分流规则 LianMeng，由上游 ios_rule_script 合并重建，导入时请选择需要的策略
+#!author=blackmatrix7
+#!homepage=https://github.com/blackmatrix7/ios_rule_script
+#!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/LianMeng.lsr
+#!date=2024-01-08 16:01:07
+#############################################
+# 来源：blackmatrix7/ios_rule_script（GPL-2.0）
+# 参考：luestr/ShuntRules 的合并方式，将域名规则与关键词/USER-AGENT/IP 规则合并为一份文件
+# 规则总数：13
+#############################################
+
+DOMAIN-SUFFIX,2333333333333.com
+DOMAIN-SUFFIX,bqtalk.com
+DOMAIN-SUFFIX,faceu.com
+DOMAIN-SUFFIX,faceu.com.cn
+DOMAIN-SUFFIX,faceu.mobi
+DOMAIN-SUFFIX,faceu.net
+DOMAIN-SUFFIX,heycan.com
+DOMAIN-SUFFIX,qmoji.mobi
+DOMAIN-SUFFIX,qmoji.net
+DOMAIN-SUFFIX,ulikecam.cn
+DOMAIN-SUFFIX,ulikecam.com
+DOMAIN-SUFFIX,ulikecam.mobi
+DOMAIN-SUFFIX,ulikecam.net

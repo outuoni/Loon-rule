@@ -1,0 +1,32 @@
+#!name=HBOAsia
+#!desc=Loon 分流规则 HBOAsia，由上游 ios_rule_script 合并重建，导入时请选择需要的策略
+#!author=blackmatrix7
+#!homepage=https://github.com/blackmatrix7/ios_rule_script
+#!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/HBOAsia.lsr
+#!date=2025-06-06 09:17:52
+#############################################
+# 来源：blackmatrix7/ios_rule_script（GPL-2.0）
+# 参考：luestr/ShuntRules 的合并方式，将域名规则与关键词/USER-AGENT/IP 规则合并为一份文件
+# 规则总数：20
+#############################################
+
+DOMAIN,44wilhpljf.execute-api.ap-southeast-1.amazonaws.com
+DOMAIN,bcbolthboa-a.akamaihd.net
+DOMAIN,cf-images.ap-southeast-1.prod.boltdns.net
+DOMAIN,dai3fd1oh325y.cloudfront.net
+DOMAIN,hboasia1-i.akamaihd.net
+DOMAIN,hboasia2-i.akamaihd.net
+DOMAIN,hboasia3-i.akamaihd.net
+DOMAIN,hboasia4-i.akamaihd.net
+DOMAIN,hboasia5-i.akamaihd.net
+DOMAIN,hboasialive.akamaized.net
+DOMAIN,hbogoprod-vod.akamaized.net
+DOMAIN,hbolb.onwardsmg.com
+DOMAIN,hbounify-prod.evergent.com
+DOMAIN,players.brightcove.net
+DOMAIN,s3-ap-southeast-1.amazonaws.com
+DOMAIN,wmff.warnermediacdn.com
+DOMAIN-SUFFIX,hbogoasia.com
+DOMAIN-SUFFIX,hbogoasia.hk
+DOMAIN-KEYWORD,.hbogoasia.
+USER-AGENT,HBO%20GO%20PROD*

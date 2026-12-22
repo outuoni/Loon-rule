@@ -1,0 +1,34 @@
+#!name=KouDaiShiShang
+#!desc=Loon 分流规则 KouDaiShiShang，由上游 ios_rule_script 合并重建，导入时请选择需要的策略
+#!author=blackmatrix7
+#!homepage=https://github.com/blackmatrix7/ios_rule_script
+#!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/KouDaiShiShang.lsr
+#!date=2025-06-06 09:17:35
+#############################################
+# 来源：blackmatrix7/ios_rule_script（GPL-2.0）
+# 参考：luestr/ShuntRules 的合并方式，将域名规则与关键词/USER-AGENT/IP 规则合并为一份文件
+# 规则总数：22
+#############################################
+
+DOMAIN-SUFFIX,91ruyu.com
+DOMAIN-SUFFIX,bibikan.cn
+DOMAIN-SUFFIX,fang.xin
+DOMAIN-SUFFIX,fangxin.com
+DOMAIN-SUFFIX,geili.cn
+DOMAIN-SUFFIX,geilicdn.com
+DOMAIN-SUFFIX,kou6ai.cn
+DOMAIN-SUFFIX,koudai.cn
+DOMAIN-SUFFIX,koudai.com
+DOMAIN-SUFFIX,v5.cc
+DOMAIN-SUFFIX,vdian.com
+DOMAIN-SUFFIX,wdfangyi.com
+DOMAIN-SUFFIX,weidian-inc.com
+DOMAIN-SUFFIX,weidian.cc
+DOMAIN-SUFFIX,weidian.cn
+DOMAIN-SUFFIX,weidian.com
+DOMAIN-SUFFIX,weidianfans.com
+DOMAIN-SUFFIX,xihuan.com.cn
+DOMAIN-SUFFIX,youshop01.com
+DOMAIN-SUFFIX,youshop02.com
+DOMAIN-SUFFIX,youshop03.com
+DOMAIN-SUFFIX,youshop04.com

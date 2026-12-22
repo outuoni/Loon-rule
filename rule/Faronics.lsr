@@ -1,0 +1,30 @@
+#!name=Faronics
+#!desc=Loon 分流规则 Faronics，由上游 ios_rule_script 合并重建，导入时请选择需要的策略
+#!author=blackmatrix7
+#!homepage=https://github.com/blackmatrix7/ios_rule_script
+#!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/Faronics.lsr
+#!date=2025-06-06 09:18:24
+#############################################
+# 来源：blackmatrix7/ios_rule_script（GPL-2.0）
+# 参考：luestr/ShuntRules 的合并方式，将域名规则与关键词/USER-AGENT/IP 规则合并为一份文件
+# 规则总数：18
+#############################################
+
+DOMAIN-SUFFIX,clickedu.co.uk
+DOMAIN-SUFFIX,deepfreeze.co.uk
+DOMAIN-SUFFIX,deepfreeze.com
+DOMAIN-SUFFIX,deepfreeze.com.br
+DOMAIN-SUFFIX,deepfreeze.eu
+DOMAIN-SUFFIX,deepfreeze.net
+DOMAIN-SUFFIX,deepfreeze.tech
+DOMAIN-SUFFIX,faronics.ca
+DOMAIN-SUFFIX,faronics.co.uk
+DOMAIN-SUFFIX,faronics.com
+DOMAIN-SUFFIX,faronics.com.au
+DOMAIN-SUFFIX,faronics.com.sg
+DOMAIN-SUFFIX,faronics.eu
+DOMAIN-SUFFIX,faronics.kayako.com
+DOMAIN-SUFFIX,faronics.tech
+DOMAIN-SUFFIX,faronicslabs.com
+DOMAIN-SUFFIX,faronicswise.co.uk
+DOMAIN-SUFFIX,faronicswise.com

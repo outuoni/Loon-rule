@@ -1,0 +1,27 @@
+#!name=MeiZu
+#!desc=Loon 分流规则 MeiZu，由上游 ios_rule_script 合并重建，导入时请选择需要的策略
+#!author=blackmatrix7
+#!homepage=https://github.com/blackmatrix7/ios_rule_script
+#!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/MeiZu.lsr
+#!date=2025-06-06 09:17:36
+#############################################
+# 来源：blackmatrix7/ios_rule_script（GPL-2.0）
+# 参考：luestr/ShuntRules 的合并方式，将域名规则与关键词/USER-AGENT/IP 规则合并为一份文件
+# 规则总数：15
+#############################################
+
+DOMAIN-SUFFIX,flyme.cn
+DOMAIN-SUFFIX,flyme.com
+DOMAIN-SUFFIX,flyme.net
+DOMAIN-SUFFIX,flymeauto.com
+DOMAIN-SUFFIX,lipro.com
+DOMAIN-SUFFIX,lipro.net
+DOMAIN-SUFFIX,mblu.com
+DOMAIN-SUFFIX,meiklife.cn
+DOMAIN-SUFFIX,meizu.cn
+DOMAIN-SUFFIX,meizu.com
+DOMAIN-SUFFIX,meizu.com.hk
+DOMAIN-SUFFIX,meizuapi.com
+DOMAIN-SUFFIX,mklink.com.cn
+DOMAIN-SUFFIX,mzres.com
+DOMAIN-SUFFIX,mzssp.cn

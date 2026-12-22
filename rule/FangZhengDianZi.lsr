@@ -1,0 +1,31 @@
+#!name=FangZhengDianZi
+#!desc=Loon 分流规则 FangZhengDianZi，由上游 ios_rule_script 合并重建，导入时请选择需要的策略
+#!author=blackmatrix7
+#!homepage=https://github.com/blackmatrix7/ios_rule_script
+#!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/FangZhengDianZi.lsr
+#!date=2025-06-06 09:19:14
+#############################################
+# 来源：blackmatrix7/ios_rule_script（GPL-2.0）
+# 参考：luestr/ShuntRules 的合并方式，将域名规则与关键词/USER-AGENT/IP 规则合并为一份文件
+# 规则总数：19
+#############################################
+
+DOMAIN-SUFFIX,cloudpress.cn
+DOMAIN-SUFFIX,cloudpub.cn
+DOMAIN-SUFFIX,fangzhengshufa.com
+DOMAIN-SUFFIX,founder.com.cn
+DOMAIN-SUFFIX,founderfx.cn
+DOMAIN-SUFFIX,founderfx.com.cn
+DOMAIN-SUFFIX,founderss.cn
+DOMAIN-SUFFIX,foundertype.com
+DOMAIN-SUFFIX,fzdzyun.cn
+DOMAIN-SUFFIX,fzdzyun.com
+DOMAIN-SUFFIX,fzdzyun.com.cn
+DOMAIN-SUFFIX,fzyun.cn
+DOMAIN-SUFFIX,fzyun.net
+DOMAIN-SUFFIX,newaircloud.com
+DOMAIN-SUFFIX,study-cloud.cn
+DOMAIN-SUFFIX,study-cloud.com
+DOMAIN-SUFFIX,w2press.cn
+DOMAIN-SUFFIX,wisestcloud.com
+DOMAIN-SUFFIX,xiezixiansheng.com

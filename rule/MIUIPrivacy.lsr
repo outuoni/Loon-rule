@@ -1,0 +1,41 @@
+#!name=MIUIPrivacy
+#!desc=Loon 分流规则 MIUIPrivacy，由上游 ios_rule_script 合并重建，导入时请选择需要的策略
+#!author=blackmatrix7
+#!homepage=https://github.com/blackmatrix7/ios_rule_script
+#!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/MIUIPrivacy.lsr
+#!date=2025-06-06 09:20:01
+#############################################
+# 来源：blackmatrix7/ios_rule_script（GPL-2.0）
+# 参考：luestr/ShuntRules 的合并方式，将域名规则与关键词/USER-AGENT/IP 规则合并为一份文件
+# 规则总数：29
+#############################################
+
+DOMAIN,a0.app.xiaomi.com
+DOMAIN,api.installer.xiaomi.com
+DOMAIN,api.jr.mi.com
+DOMAIN,auth.be.sec.miui.com
+DOMAIN,ccc.sys.miui.com
+DOMAIN,cn.app.chat.xiaomi.net
+DOMAIN,data.mistat.xiaomi.com
+DOMAIN,diagnosis.ad.xiaomi.com
+DOMAIN,etl-xlmc-ssl.sandai.net
+DOMAIN,flash.sec.miui.com
+DOMAIN,idm.api.io.mi.com
+DOMAIN,ixav-cse.avlyun.com
+DOMAIN,jupiter.sys.miui.com
+DOMAIN,log.ad.xiaomi.com
+DOMAIN,log.avlyun.sec.intl.miui.com
+DOMAIN,logupdate.avlyun.sec.miui.com
+DOMAIN,m.track.ad.xiaomi.com
+DOMAIN,mazu.sec.miui.com
+DOMAIN,metok.sys.miui.com
+DOMAIN,miav-cse.avlyun.com
+DOMAIN,miui-fxcse.avlyun.com
+DOMAIN,qsb.browser.miui.srv
+DOMAIN,rom.pt.miui.srv
+DOMAIN,sdkconf.avlyun.com
+DOMAIN,sdkconfig.ad.xiaomi.com
+DOMAIN,ssl-cdn.static.browser.mi-img.com
+DOMAIN,tmfsdk.m.qq.com
+DOMAIN,tracking.miui.com
+DOMAIN,update.avlyun.sec.miui.com

@@ -1,0 +1,31 @@
+#!name=PPTV
+#!desc=Loon 分流规则 PPTV，由上游 ios_rule_script 合并重建，导入时请选择需要的策略
+#!author=blackmatrix7
+#!homepage=https://github.com/blackmatrix7/ios_rule_script
+#!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/PPTV.lsr
+#!date=2025-06-06 09:17:37
+#############################################
+# 来源：blackmatrix7/ios_rule_script（GPL-2.0）
+# 参考：luestr/ShuntRules 的合并方式，将域名规则与关键词/USER-AGENT/IP 规则合并为一份文件
+# 规则总数：19
+#############################################
+
+DOMAIN-SUFFIX,bkrent.cn
+DOMAIN-SUFFIX,g1d.net
+DOMAIN-SUFFIX,iptv.com.cn
+DOMAIN-SUFFIX,jiwunote.com.cn
+DOMAIN-SUFFIX,kidkk.cn
+DOMAIN-SUFFIX,kidpp.cn
+DOMAIN-SUFFIX,kidsn.cn
+DOMAIN-SUFFIX,kidyy.cn
+DOMAIN-SUFFIX,pplive.cn
+DOMAIN-SUFFIX,pplive.com
+DOMAIN-SUFFIX,pplive.com.cn
+DOMAIN-SUFFIX,pplive.net
+DOMAIN-SUFFIX,pptv.com
+DOMAIN-SUFFIX,pptvdata.com
+DOMAIN-SUFFIX,pptvimg.com
+DOMAIN-SUFFIX,pptvnet.com
+DOMAIN-SUFFIX,pptvyun.com
+DOMAIN-SUFFIX,snrent.cn
+DOMAIN-SUFFIX,synacast.com
