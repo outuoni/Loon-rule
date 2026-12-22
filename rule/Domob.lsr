@@ -1,0 +1,38 @@
+#!name=Domob
+#!desc=Loon 分流规则 Domob，由上游 ios_rule_script 合并重建，导入时请选择需要的策略
+#!author=blackmatrix7
+#!homepage=https://github.com/blackmatrix7/ios_rule_script
+#!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/Domob.lsr
+#!date=2025-06-06 09:17:33
+#############################################
+# 来源：blackmatrix7/ios_rule_script（GPL-2.0）
+# 参考：luestr/ShuntRules 的合并方式，将域名规则与关键词/USER-AGENT/IP 规则合并为一份文件
+# 规则总数：26
+#############################################
+
+DOMAIN-SUFFIX,dmaow.com
+DOMAIN-SUFFIX,dmrta.com
+DOMAIN-SUFFIX,dmrtb.cn
+DOMAIN-SUFFIX,dmrtb.com
+DOMAIN-SUFFIX,dmvideo.cn
+DOMAIN-SUFFIX,dmvideo.mobi
+DOMAIN-SUFFIX,dmvideo.net
+DOMAIN-SUFFIX,dmvideo.org
+DOMAIN-SUFFIX,dmyouxi.com
+DOMAIN-SUFFIX,domob-inc.cn
+DOMAIN-SUFFIX,domob-inc.com
+DOMAIN-SUFFIX,domob.cn
+DOMAIN-SUFFIX,domob.com.cn
+DOMAIN-SUFFIX,domob.org
+DOMAIN-SUFFIX,domobcdn.cn
+DOMAIN-SUFFIX,domobcdn.com
+DOMAIN-SUFFIX,domobnetwork.com
+DOMAIN-SUFFIX,duomeng.cn
+DOMAIN-SUFFIX,duomeng.net
+DOMAIN-SUFFIX,duomeng.org
+DOMAIN-SUFFIX,modh.cn
+DOMAIN-SUFFIX,modh.com.cn
+DOMAIN-SUFFIX,moxz.cn
+DOMAIN-SUFFIX,moxz.net
+DOMAIN-SUFFIX,ugdesk.cn
+DOMAIN-SUFFIX,ugdesk.com

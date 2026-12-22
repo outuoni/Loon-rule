@@ -1,0 +1,45 @@
+#!name=EastMoney
+#!desc=Loon 分流规则 EastMoney，由上游 ios_rule_script 合并重建，导入时请选择需要的策略
+#!author=blackmatrix7
+#!homepage=https://github.com/blackmatrix7/ios_rule_script
+#!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/EastMoney.lsr
+#!date=2025-06-06 09:17:33
+#############################################
+# 来源：blackmatrix7/ios_rule_script（GPL-2.0）
+# 参考：luestr/ShuntRules 的合并方式，将域名规则与关键词/USER-AGENT/IP 规则合并为一份文件
+# 规则总数：33
+#############################################
+
+DOMAIN-SUFFIX,1234567.com.cn
+DOMAIN-SUFFIX,18.cn
+DOMAIN-SUFFIX,18.com.cn
+DOMAIN-SUFFIX,95021.com
+DOMAIN-SUFFIX,caifutong.com.cn
+DOMAIN-SUFFIX,caimi.cn
+DOMAIN-SUFFIX,caimi.com.cn
+DOMAIN-SUFFIX,dfcfs.cn
+DOMAIN-SUFFIX,dfcfs.com
+DOMAIN-SUFFIX,dfcfw.com
+DOMAIN-SUFFIX,dingqibao.cn
+DOMAIN-SUFFIX,dingqibao.com
+DOMAIN-SUFFIX,dingqibao.com.cn
+DOMAIN-SUFFIX,dongfanglicaishi.com
+DOMAIN-SUFFIX,eastmoney.com
+DOMAIN-SUFFIX,eastmoneyfutures.com
+DOMAIN-SUFFIX,emsec.hk
+DOMAIN-SUFFIX,guba.com.cn
+DOMAIN-SUFFIX,haitunzhibo.com
+DOMAIN-SUFFIX,huoqibao.cn
+DOMAIN-SUFFIX,huoqibao.com
+DOMAIN-SUFFIX,huoqibao.com.cn
+DOMAIN-SUFFIX,langke.tv
+DOMAIN-SUFFIX,samacn.org.cn
+DOMAIN-SUFFIX,tiantianfunds.cn
+DOMAIN-SUFFIX,txjhqh.com
+DOMAIN-SUFFIX,uufund.cn
+DOMAIN-SUFFIX,uufund.com
+DOMAIN-SUFFIX,xzsec.com
+DOMAIN-SUFFIX,zhaiba.com
+DOMAIN-SUFFIX,zhongcaisuo.cn
+DOMAIN-SUFFIX,zhongcaisuo.com
+DOMAIN-SUFFIX,zhongcaisuo.com.cn

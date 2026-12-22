@@ -1,0 +1,39 @@
+#!name=DuoWan
+#!desc=Loon 分流规则 DuoWan，由上游 ios_rule_script 合并重建，导入时请选择需要的策略
+#!author=blackmatrix7
+#!homepage=https://github.com/blackmatrix7/ios_rule_script
+#!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/DuoWan.lsr
+#!date=2025-06-06 09:18:24
+#############################################
+# 来源：blackmatrix7/ios_rule_script（GPL-2.0）
+# 参考：luestr/ShuntRules 的合并方式，将域名规则与关键词/USER-AGENT/IP 规则合并为一份文件
+# 规则总数：27
+#############################################
+
+DOMAIN-SUFFIX,5253.com
+DOMAIN-SUFFIX,bcshipgo.com
+DOMAIN-SUFFIX,bigda.com
+DOMAIN-SUFFIX,blogchina.org
+DOMAIN-SUFFIX,c19ce66ff87253fdda68740edcb7ce3b.v.smtcdns.net
+DOMAIN-SUFFIX,chinaduo.com
+DOMAIN-SUFFIX,duowan.cn
+DOMAIN-SUFFIX,duowan.com
+DOMAIN-SUFFIX,duowan.com.cn
+DOMAIN-SUFFIX,dwstatic.com
+DOMAIN-SUFFIX,hiido.cn
+DOMAIN-SUFFIX,hiido.com
+DOMAIN-SUFFIX,hiido.net
+DOMAIN-SUFFIX,huanju.cn
+DOMAIN-SUFFIX,huanju.net
+DOMAIN-SUFFIX,huanjuyun.com
+DOMAIN-SUFFIX,joyy.com
+DOMAIN-SUFFIX,joyyinc.com
+DOMAIN-SUFFIX,joyyued.com
+DOMAIN-SUFFIX,pikoplay.com
+DOMAIN-SUFFIX,vooedit.com
+DOMAIN-SUFFIX,yy.com
+DOMAIN-SUFFIX,yy.com.cn
+DOMAIN-SUFFIX,yyclouds.com
+DOMAIN-SUFFIX,yygamedev.com
+DOMAIN-SUFFIX,yystatic.com
+DOMAIN-SUFFIX,zhiniu8.com
