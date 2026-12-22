@@ -728,3 +728,10 @@ https://www.nsloon.com/openloon/import?rules=https://raw.githubusercontent.com/o
 ## 插件镜像
 
 另镜像了 fmz200/wool_scripts 的 Loon 去广告插件（727 个拆分插件 + 6 个合集，GPL-3.0），索引与一键导入见 [plugin/README.md](plugin/README.md)。
+
+## 个人配置
+
+`config/loon-qcsj.conf` 为个人 Loon 完整配置，使用前需在 [Remote Proxy] 添加自己的订阅，[Mitm] 证书需自行生成。
+
+- [一键导入](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2Foutuoni%2Floon-rule%2Fmain%2Fconfig%2Floon-qcsj.conf)
+- [Raw](https://raw.githubusercontent.com/outuoni/loon-rule/main/config/loon-qcsj.conf)
