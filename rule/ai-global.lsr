@@ -4,7 +4,7 @@
 #!homepage=https://github.com/outuoni/loon-rule
 #!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/ai-global.lsr
 #############################################
-# 个人自建规则，规则总数：499
+# 个人自建规则，规则总数：519
 # 来源：提取自 viewer12/OverseasAI.list（聚合自 blackmatrix7/ios_rule_script，GPL-2.0）
 # 提取日期：2026-12-22（源文件 UPDATED 2026-12-21）
 #############################################
@@ -508,3 +508,25 @@ IP-CIDR,24.199.123.28/32,no-resolve
 IP-CIDR,64.23.132.171/32,no-resolve
 IP-ASN,14061,no-resolve
 IP-ASN,20473,no-resolve
+
+# 国内厂商海外版（2026-12-22 自 ai-cn 剔出）
+DOMAIN,dashscope-intl.aliyuncs.com
+DOMAIN,token-plan.ap-southeast-1.maas.aliyuncs.com
+DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwenlm.ai
+DOMAIN-SUFFIX,codebuddy.ai
+DOMAIN-SUFFIX,workbuddy.ai
+DOMAIN-SUFFIX,kling-ai.com
+DOMAIN-SUFFIX,kling.ai
+DOMAIN-SUFFIX,klingai.com
+DOMAIN-SUFFIX,longcat.ai
+DOMAIN-SUFFIX,hailuoai.com
+DOMAIN-SUFFIX,minimax.io
+DOMAIN,api-inference.modelscope.ai
+DOMAIN-SUFFIX,kimi.ai
+DOMAIN-SUFFIX,moonshot.ai
+DOMAIN-SUFFIX,stepfun.ai
+DOMAIN-SUFFIX,tabbit.ai
+DOMAIN,tokenhub-intl.tencentmaas.com
+DOMAIN,qanything.ai
+DOMAIN-SUFFIX,z.ai

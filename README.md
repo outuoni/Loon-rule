@@ -33,8 +33,8 @@ https://www.nsloon.com/openloon/import?rules=https://raw.githubusercontent.com/o
 | 分类 | 规则数 | 规则链接 |
 | --- | ---: | --- |
 | MuseAI（人工智能 Muse AI） | 4 | [一键导入](https://www.nsloon.com/openloon/import?rules=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/MuseAI.lsr) · [Raw](https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/MuseAI.lsr) |
-| 国外智能-ai（ai-global） | 499 | [一键导入](https://www.nsloon.com/openloon/import?rules=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/ai-global.lsr) · [Raw](https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/ai-global.lsr) |
-| 国内智能-ai（ai-cn） | 198 | [一键导入](https://www.nsloon.com/openloon/import?rules=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/ai-cn.lsr) · [Raw](https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/ai-cn.lsr) |
+| 国外智能-ai（ai-global） | 519 | [一键导入](https://www.nsloon.com/openloon/import?rules=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/ai-global.lsr) · [Raw](https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/ai-global.lsr) |
+| 国内智能-ai（ai-cn） | 178 | [一键导入](https://www.nsloon.com/openloon/import?rules=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/ai-cn.lsr) · [Raw](https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/ai-cn.lsr) |
 | SecurityCamera（安防监控与 P2P） | 18 | [一键导入](https://www.nsloon.com/openloon/import?rules=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/SecurityCamera.lsr) · [Raw](https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/SecurityCamera.lsr) |
 | ByteDanceDirect（字节系全域直连） | 19 | [一键导入](https://www.nsloon.com/openloon/import?rules=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/ByteDanceDirect.lsr) · [Raw](https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/ByteDanceDirect.lsr) |
 | BankDirect（金融银行） | 11 | [一键导入](https://www.nsloon.com/openloon/import?rules=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/BankDirect.lsr) · [Raw](https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/BankDirect.lsr) |
