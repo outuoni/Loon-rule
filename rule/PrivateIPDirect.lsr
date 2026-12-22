@@ -1,0 +1,25 @@
+#!name=PrivateIPDirect
+#!desc=国内 IP 与内网/保留/特殊地址段（GEOIP,CN + 私有/保留 IP 段）分流规则，导入时请选择需要的策略（建议 DIRECT）
+#!author=outuoni
+#!homepage=https://github.com/outuoni/loon-rule
+#!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/PrivateIPDirect.lsr
+#############################################
+# 个人自建规则，规则总数：16
+#############################################
+
+GEOIP,CN
+IP-CIDR,10.0.0.0/8,no-resolve
+IP-CIDR,172.16.0.0/12,no-resolve
+IP-CIDR,192.168.0.0/16,no-resolve
+IP-CIDR,127.0.0.0/8,no-resolve
+IP-CIDR,224.0.0.0/4,no-resolve
+IP-CIDR,239.0.0.0/8,no-resolve
+IP-CIDR6,fc00::/7,no-resolve
+IP-CIDR6,fe80::/10,no-resolve
+IP-CIDR6,ff00::/8,no-resolve
+IP-CIDR6,2001:db8::/32,no-resolve
+IP-CIDR6,2001:10::/28,no-resolve
+IP-CIDR,0.0.0.0/8,no-resolve
+IP-CIDR,100.64.0.0/10,no-resolve
+IP-CIDR,169.254.0.0/16,no-resolve
+IP-CIDR,198.18.0.0/15,no-resolve

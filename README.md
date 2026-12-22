@@ -45,6 +45,7 @@ https://www.nsloon.com/openloon/import?rules=https://raw.githubusercontent.com/o
 | SichuanDirect（四川本地运营商） | 14 | [一键导入](https://www.nsloon.com/openloon/import?rules=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/SichuanDirect.lsr) · [Raw](https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/SichuanDirect.lsr) |
 | MusicDirect（音乐与流媒体） | 9 | [一键导入](https://www.nsloon.com/openloon/import?rules=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/MusicDirect.lsr) · [Raw](https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/MusicDirect.lsr) |
 | CommonDirect（常用服务、地图、云与智能家居） | 29 | [一键导入](https://www.nsloon.com/openloon/import?rules=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/CommonDirect.lsr) · [Raw](https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/CommonDirect.lsr) |
+| PrivateIPDirect（国内 IP 与内网/保留地址段） | 16 | [一键导入](https://www.nsloon.com/openloon/import?rules=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/PrivateIPDirect.lsr) · [Raw](https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/PrivateIPDirect.lsr) |
 | HonorOfKings（国外版王者荣耀） | 5 | [一键导入](https://www.nsloon.com/openloon/import?rules=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/HonorOfKings.lsr) · [Raw](https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/HonorOfKings.lsr) |
 
 ## 规则目录
