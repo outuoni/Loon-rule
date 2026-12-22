@@ -1,0 +1,31 @@
+#!name=Adidas
+#!desc=Loon 分流规则 Adidas，由上游 ios_rule_script 合并重建，导入时请选择需要的策略
+#!author=blackmatrix7
+#!homepage=https://github.com/blackmatrix7/ios_rule_script
+#!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/Adidas.lsr
+#!date=2025-06-06 09:17:42
+#############################################
+# 来源：blackmatrix7/ios_rule_script（GPL-2.0）
+# 参考：luestr/ShuntRules 的合并方式，将域名规则与关键词/USER-AGENT/IP 规则合并为一份文件
+# 规则总数：19
+#############################################
+
+DOMAIN-SUFFIX,adidas.at
+DOMAIN-SUFFIX,adidas.be
+DOMAIN-SUFFIX,adidas.ch
+DOMAIN-SUFFIX,adidas.co.in
+DOMAIN-SUFFIX,adidas.co.uk
+DOMAIN-SUFFIX,adidas.com
+DOMAIN-SUFFIX,adidas.com.cn
+DOMAIN-SUFFIX,adidas.com.sa
+DOMAIN-SUFFIX,adidas.com.tw
+DOMAIN-SUFFIX,adidas.cz
+DOMAIN-SUFFIX,adidas.de
+DOMAIN-SUFFIX,adidas.dk
+DOMAIN-SUFFIX,adidas.hu
+DOMAIN-SUFFIX,adidas.ie
+DOMAIN-SUFFIX,adidas.it
+DOMAIN-SUFFIX,adidas.nl
+DOMAIN-SUFFIX,adidas.pl
+DOMAIN-SUFFIX,adidas.ru
+DOMAIN-SUFFIX,adidas.se
