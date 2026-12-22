@@ -1,0 +1,45 @@
+#!name=UKMedia
+#!desc=Loon 分流规则 UKMedia，由上游 ios_rule_script 合并重建，导入时请选择需要的策略
+#!author=blackmatrix7
+#!homepage=https://github.com/blackmatrix7/ios_rule_script
+#!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/UKMedia.lsr
+#!date=2025-06-06 09:20:02
+#############################################
+# 来源：blackmatrix7/ios_rule_script（GPL-2.0）
+# 参考：luestr/ShuntRules 的合并方式，将域名规则与关键词/USER-AGENT/IP 规则合并为一份文件
+# 规则总数：33
+#############################################
+
+DOMAIN,itvpnp.live.ott.irdeto.com
+DOMAIN,itvpnp.stage.ott.irdeto.com
+DOMAIN,itvpnpmobile-a.akamaihd.net
+DOMAIN,vod-dash-ww-live.akamaized.net
+DOMAIN,vod-thumb-ww-live.akamaized.net
+DOMAIN,vs-cmaf-pushb-ww-live.akamaized.net
+DOMAIN-SUFFIX,bb-static.com
+DOMAIN-SUFFIX,bbc
+DOMAIN-SUFFIX,bbc-reporting-api.app
+DOMAIN-SUFFIX,bbc.co
+DOMAIN-SUFFIX,bbc.co.uk
+DOMAIN-SUFFIX,bbc.com
+DOMAIN-SUFFIX,bbc.in
+DOMAIN-SUFFIX,bbc.net.uk
+DOMAIN-SUFFIX,bbcchinese.com
+DOMAIN-SUFFIX,bbci.co
+DOMAIN-SUFFIX,bbci.co.uk
+DOMAIN-SUFFIX,bbcmedia.co.uk
+DOMAIN-SUFFIX,bbcpersian.com
+DOMAIN-SUFFIX,bbcverticals.com
+DOMAIN-SUFFIX,bidi.net.uk
+DOMAIN-SUFFIX,britbox.co.uk
+DOMAIN-SUFFIX,britbox.com
+DOMAIN-SUFFIX,c4assets.com
+DOMAIN-SUFFIX,channel4.com
+DOMAIN-SUFFIX,itv.com
+DOMAIN-SUFFIX,itvstatic.com
+DOMAIN-SUFFIX,massive-itv.com
+DOMAIN-KEYWORD,bbcfmt
+DOMAIN-KEYWORD,uk-live
+USER-AGENT,All4*
+USER-AGENT,BBCiPlayer*
+USER-AGENT,ITV_Player*

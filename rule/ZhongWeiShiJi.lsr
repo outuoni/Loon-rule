@@ -1,0 +1,29 @@
+#!name=ZhongWeiShiJi
+#!desc=Loon 分流规则 ZhongWeiShiJi，由上游 ios_rule_script 合并重建，导入时请选择需要的策略
+#!author=blackmatrix7
+#!homepage=https://github.com/blackmatrix7/ios_rule_script
+#!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/ZhongWeiShiJi.lsr
+#!date=2025-06-06 09:17:41
+#############################################
+# 来源：blackmatrix7/ios_rule_script（GPL-2.0）
+# 参考：luestr/ShuntRules 的合并方式，将域名规则与关键词/USER-AGENT/IP 规则合并为一份文件
+# 规则总数：17
+#############################################
+
+DOMAIN-SUFFIX,afdvr.cc
+DOMAIN-SUFFIX,aiwei365.com.cn
+DOMAIN-SUFFIX,aiwei365.net.cn
+DOMAIN-SUFFIX,cloudsee.com
+DOMAIN-SUFFIX,cloudsee.net
+DOMAIN-SUFFIX,cloudseetech.com
+DOMAIN-SUFFIX,jovcloud.com
+DOMAIN-SUFFIX,jovetech.cn
+DOMAIN-SUFFIX,jovetech.com
+DOMAIN-SUFFIX,jovision.cn
+DOMAIN-SUFFIX,jovision.com
+DOMAIN-SUFFIX,jovisionai.com
+DOMAIN-SUFFIX,jovmall.com
+DOMAIN-SUFFIX,nvsip.com
+DOMAIN-SUFFIX,soovvi.com
+DOMAIN-SUFFIX,sunywo.com
+DOMAIN-SUFFIX,xunvision.com

@@ -1,0 +1,65 @@
+#!name=QiNiuYun
+#!desc=Loon 分流规则 QiNiuYun，由上游 ios_rule_script 合并重建，导入时请选择需要的策略
+#!author=blackmatrix7
+#!homepage=https://github.com/blackmatrix7/ios_rule_script
+#!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/QiNiuYun.lsr
+#!date=2025-06-06 09:17:37
+#############################################
+# 来源：blackmatrix7/ios_rule_script（GPL-2.0）
+# 参考：luestr/ShuntRules 的合并方式，将域名规则与关键词/USER-AGENT/IP 规则合并为一份文件
+# 规则总数：53
+#############################################
+
+DOMAIN-SUFFIX,atlab.ai
+DOMAIN-SUFFIX,cdnhub.net
+DOMAIN-SUFFIX,cloudappl.com
+DOMAIN-SUFFIX,clouddn.com
+DOMAIN-SUFFIX,cloudvdn.com
+DOMAIN-SUFFIX,doxygen.io
+DOMAIN-SUFFIX,everbox.net
+DOMAIN-SUFFIX,fusionappl.com
+DOMAIN-SUFFIX,goproxy.cn
+DOMAIN-SUFFIX,kirkcloud.com
+DOMAIN-SUFFIX,niuclass.net
+DOMAIN-SUFFIX,pilidns.com
+DOMAIN-SUFFIX,qbox.me
+DOMAIN-SUFFIX,qbox.net
+DOMAIN-SUFFIX,qibox.com
+DOMAIN-SUFFIX,qiniu-enterprise.com
+DOMAIN-SUFFIX,qiniu-solutions.com
+DOMAIN-SUFFIX,qiniu.co
+DOMAIN-SUFFIX,qiniu.com
+DOMAIN-SUFFIX,qiniu.com.cn
+DOMAIN-SUFFIX,qiniu.in
+DOMAIN-SUFFIX,qiniu.io
+DOMAIN-SUFFIX,qiniu.org
+DOMAIN-SUFFIX,qiniu.us
+DOMAIN-SUFFIX,qiniu.work
+DOMAIN-SUFFIX,qiniuapi.com
+DOMAIN-SUFFIX,qiniuapp.com
+DOMAIN-SUFFIX,qiniublob.com
+DOMAIN-SUFFIX,qiniucc.com
+DOMAIN-SUFFIX,qiniucdn.com
+DOMAIN-SUFFIX,qiniucloud.net
+DOMAIN-SUFFIX,qiniucs.com
+DOMAIN-SUFFIX,qiniudn.com
+DOMAIN-SUFFIX,qiniudns.com
+DOMAIN-SUFFIX,qiniudns.net
+DOMAIN-SUFFIX,qiniudns2.com
+DOMAIN-SUFFIX,qiniug.com
+DOMAIN-SUFFIX,qiniuimg.com
+DOMAIN-SUFFIX,qiniuinc.com
+DOMAIN-SUFFIX,qiniukodo.com
+DOMAIN-SUFFIX,qiniup.com
+DOMAIN-SUFFIX,qiniupkg.com
+DOMAIN-SUFFIX,qiniuqcdn.com
+DOMAIN-SUFFIX,qiniurs.com
+DOMAIN-SUFFIX,qiniutek.com
+DOMAIN-SUFFIX,qnfcdn.com
+DOMAIN-SUFFIX,qnlinking.com
+DOMAIN-SUFFIX,qnqcdn.net
+DOMAIN-SUFFIX,qnsdk.com
+DOMAIN-SUFFIX,qnssl.com
+DOMAIN-SUFFIX,qnydns.com
+DOMAIN-SUFFIX,qnydns.net
+DOMAIN-SUFFIX,staticfile.org

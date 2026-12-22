@@ -1,0 +1,34 @@
+#!name=RuanMei
+#!desc=Loon 分流规则 RuanMei，由上游 ios_rule_script 合并重建，导入时请选择需要的策略
+#!author=blackmatrix7
+#!homepage=https://github.com/blackmatrix7/ios_rule_script
+#!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/RuanMei.lsr
+#!date=2025-06-06 09:17:37
+#############################################
+# 来源：blackmatrix7/ios_rule_script（GPL-2.0）
+# 参考：luestr/ShuntRules 的合并方式，将域名规则与关键词/USER-AGENT/IP 规则合并为一份文件
+# 规则总数：22
+#############################################
+
+DOMAIN-SUFFIX,6655.com
+DOMAIN-SUFFIX,cike.cn
+DOMAIN-SUFFIX,cooldock.com
+DOMAIN-SUFFIX,dnsnut.com
+DOMAIN-SUFFIX,fengkeji.com
+DOMAIN-SUFFIX,henku.com
+DOMAIN-SUFFIX,ithome.com
+DOMAIN-SUFFIX,ithome.net
+DOMAIN-SUFFIX,jimeng.com
+DOMAIN-SUFFIX,lapin365.com
+DOMAIN-SUFFIX,loogoo.com
+DOMAIN-SUFFIX,ruanmei.cn
+DOMAIN-SUFFIX,ruanmei.com
+DOMAIN-SUFFIX,saayaa.com
+DOMAIN-SUFFIX,souxia.com
+DOMAIN-SUFFIX,tweakcube.com
+DOMAIN-SUFFIX,vista123.com
+DOMAIN-SUFFIX,wanhongbao.com
+DOMAIN-SUFFIX,win7china.com
+DOMAIN-SUFFIX,win8china.com
+DOMAIN-SUFFIX,yaodu365.com
+DOMAIN-SUFFIX,zuihuimai.com

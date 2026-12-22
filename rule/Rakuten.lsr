@@ -1,0 +1,30 @@
+#!name=Rakuten
+#!desc=Loon 分流规则 Rakuten，由上游 ios_rule_script 合并重建，导入时请选择需要的策略
+#!author=blackmatrix7
+#!homepage=https://github.com/blackmatrix7/ios_rule_script
+#!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/Rakuten.lsr
+#!date=2025-06-06 09:17:47
+#############################################
+# 来源：blackmatrix7/ios_rule_script（GPL-2.0）
+# 参考：luestr/ShuntRules 的合并方式，将域名规则与关键词/USER-AGENT/IP 规则合并为一份文件
+# 规则总数：18
+#############################################
+
+DOMAIN-SUFFIX,ebates.com
+DOMAIN-SUFFIX,infoseek.co.jp
+DOMAIN-SUFFIX,o50.jp
+DOMAIN-SUFFIX,r10.to
+DOMAIN-SUFFIX,r10s.com
+DOMAIN-SUFFIX,r10s.jp
+DOMAIN-SUFFIX,rakuten-static.com
+DOMAIN-SUFFIX,rakuten.ca
+DOMAIN-SUFFIX,rakuten.co.jp
+DOMAIN-SUFFIX,rakuten.com
+DOMAIN-SUFFIX,rakuten.com.tw
+DOMAIN-SUFFIX,rakuten.ne.jp
+DOMAIN-SUFFIX,rakuten.tw
+DOMAIN-SUFFIX,rclon.com
+DOMAIN-SUFFIX,rebates.jp
+DOMAIN-SUFFIX,showtime.co.jp
+DOMAIN-SUFFIX,viber.co.jp
+DOMAIN-SUFFIX,viber.com

@@ -1,0 +1,43 @@
+#!name=ThomsonReuters
+#!desc=Loon 分流规则 ThomsonReuters，由上游 ios_rule_script 合并重建，导入时请选择需要的策略
+#!author=blackmatrix7
+#!homepage=https://github.com/blackmatrix7/ios_rule_script
+#!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/ThomsonReuters.lsr
+#!date=2025-06-06 09:17:48
+#############################################
+# 来源：blackmatrix7/ios_rule_script（GPL-2.0）
+# 参考：luestr/ShuntRules 的合并方式，将域名规则与关键词/USER-AGENT/IP 规则合并为一份文件
+# 规则总数：31
+#############################################
+
+DOMAIN-SUFFIX,aranzadi.es
+DOMAIN-SUFFIX,corepublishingsolutions.com
+DOMAIN-SUFFIX,elite.com
+DOMAIN-SUFFIX,legaltracker.com
+DOMAIN-SUFFIX,livrariart.com.br
+DOMAIN-SUFFIX,reuters.com
+DOMAIN-SUFFIX,reuters.tv
+DOMAIN-SUFFIX,reutersagency.cn
+DOMAIN-SUFFIX,reutersmedia.net
+DOMAIN-SUFFIX,sweetandmaxwell.co.uk
+DOMAIN-SUFFIX,thomsonreuters.ca
+DOMAIN-SUFFIX,thomsonreuters.cn
+DOMAIN-SUFFIX,thomsonreuters.co.jp
+DOMAIN-SUFFIX,thomsonreuters.co.kr
+DOMAIN-SUFFIX,thomsonreuters.co.nz
+DOMAIN-SUFFIX,thomsonreuters.co.uk
+DOMAIN-SUFFIX,thomsonreuters.com
+DOMAIN-SUFFIX,thomsonreuters.com.ar
+DOMAIN-SUFFIX,thomsonreuters.com.au
+DOMAIN-SUFFIX,thomsonreuters.com.br
+DOMAIN-SUFFIX,thomsonreuters.com.hk
+DOMAIN-SUFFIX,thomsonreuters.com.my
+DOMAIN-SUFFIX,thomsonreuters.com.pe
+DOMAIN-SUFFIX,thomsonreuters.com.sg
+DOMAIN-SUFFIX,thomsonreuters.com.tr
+DOMAIN-SUFFIX,thomsonreuters.es
+DOMAIN-SUFFIX,thomsonreuters.in
+DOMAIN-SUFFIX,thomsonreuters.ru
+DOMAIN-SUFFIX,thomsonreutersmexico.com
+DOMAIN-SUFFIX,tmsnrt.rs
+DOMAIN-SUFFIX,tr.com

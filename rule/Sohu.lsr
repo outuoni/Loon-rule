@@ -1,0 +1,65 @@
+#!name=Sohu
+#!desc=Loon 分流规则 Sohu，由上游 ios_rule_script 合并重建，导入时请选择需要的策略
+#!author=blackmatrix7
+#!homepage=https://github.com/blackmatrix7/ios_rule_script
+#!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/Sohu.lsr
+#!date=2025-06-06 09:17:38
+#############################################
+# 来源：blackmatrix7/ios_rule_script（GPL-2.0）
+# 参考：luestr/ShuntRules 的合并方式，将域名规则与关键词/USER-AGENT/IP 规则合并为一份文件
+# 规则总数：53
+#############################################
+
+DOMAIN-SUFFIX,acoloo.com
+DOMAIN-SUFFIX,baokang.com
+DOMAIN-SUFFIX,didipai.com
+DOMAIN-SUFFIX,dm518.cn
+DOMAIN-SUFFIX,domeos.cn
+DOMAIN-SUFFIX,domeos.com.cn
+DOMAIN-SUFFIX,focus.cn
+DOMAIN-SUFFIX,gfeel.com.cn
+DOMAIN-SUFFIX,ggoplay.com
+DOMAIN-SUFFIX,ggowan.com
+DOMAIN-SUFFIX,go2map.com
+DOMAIN-SUFFIX,goodfeel.cn
+DOMAIN-SUFFIX,hixiaoe.com
+DOMAIN-SUFFIX,imancheng.cn
+DOMAIN-SUFFIX,itc.cn
+DOMAIN-SUFFIX,itc.com.cn
+DOMAIN-SUFFIX,k.sohu
+DOMAIN-SUFFIX,m.sohu
+DOMAIN-SUFFIX,pinyin.cn
+DOMAIN-SUFFIX,qd.ink
+DOMAIN-SUFFIX,sg.cn
+DOMAIN-SUFFIX,sgyeyou.com
+DOMAIN-SUFFIX,sgyouxi.com
+DOMAIN-SUFFIX,sogo.com
+DOMAIN-SUFFIX,sogou-inc.com
+DOMAIN-SUFFIX,sogou-op.org
+DOMAIN-SUFFIX,sogou.cn
+DOMAIN-SUFFIX,sogou.com
+DOMAIN-SUFFIX,sogou.com.cn
+DOMAIN-SUFFIX,sogou.net
+DOMAIN-SUFFIX,sogoucdn.com
+DOMAIN-SUFFIX,sohu-inc.com
+DOMAIN-SUFFIX,sohu.cn
+DOMAIN-SUFFIX,sohu.com
+DOMAIN-SUFFIX,sohu.com.cn
+DOMAIN-SUFFIX,sohuapps.com
+DOMAIN-SUFFIX,sohucs.com
+DOMAIN-SUFFIX,sohumail.com
+DOMAIN-SUFFIX,sohuora.com
+DOMAIN-SUFFIX,sohurdc.com
+DOMAIN-SUFFIX,sohusce.com
+DOMAIN-SUFFIX,soso.com
+DOMAIN-SUFFIX,soso.com.cn
+DOMAIN-SUFFIX,sososnap.com
+DOMAIN-SUFFIX,t.sohu
+DOMAIN-SUFFIX,teemo.cn
+DOMAIN-SUFFIX,tv.sohu
+DOMAIN-SUFFIX,v.sohu
+DOMAIN-SUFFIX,wowenwen.com
+DOMAIN-SUFFIX,xinyan.cn
+DOMAIN-SUFFIX,yeyousg.com
+DOMAIN-SUFFIX,yidianliulan.cn
+DOMAIN-SUFFIX,yidianliulan.com

@@ -1,0 +1,26 @@
+#!name=YiXiaKeJi
+#!desc=Loon 分流规则 YiXiaKeJi，由上游 ios_rule_script 合并重建，导入时请选择需要的策略
+#!author=blackmatrix7
+#!homepage=https://github.com/blackmatrix7/ios_rule_script
+#!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/YiXiaKeJi.lsr
+#!date=2025-06-06 09:17:40
+#############################################
+# 来源：blackmatrix7/ios_rule_script（GPL-2.0）
+# 参考：luestr/ShuntRules 的合并方式，将域名规则与关键词/USER-AGENT/IP 规则合并为一份文件
+# 规则总数：14
+#############################################
+
+DOMAIN-SUFFIX,huangka.com
+DOMAIN-SUFFIX,iyuezhang.net
+DOMAIN-SUFFIX,miaokan.com
+DOMAIN-SUFFIX,miaopai.com
+DOMAIN-SUFFIX,vbbobo.com
+DOMAIN-SUFFIX,vitamio.net
+DOMAIN-SUFFIX,vitamio.org
+DOMAIN-SUFFIX,vitamio.tv
+DOMAIN-SUFFIX,vplayer.net
+DOMAIN-SUFFIX,weishipin.com
+DOMAIN-SUFFIX,xiaoka.tv
+DOMAIN-SUFFIX,xiaokaxiu.com
+DOMAIN-SUFFIX,yixia.com
+DOMAIN-SUFFIX,yixiatong.com

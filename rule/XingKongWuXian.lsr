@@ -1,0 +1,31 @@
+#!name=XingKongWuXian
+#!desc=Loon 分流规则 XingKongWuXian，由上游 ios_rule_script 合并重建，导入时请选择需要的策略
+#!author=blackmatrix7
+#!homepage=https://github.com/blackmatrix7/ios_rule_script
+#!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/rule/XingKongWuXian.lsr
+#!date=2024-01-08 16:02:55
+#############################################
+# 来源：blackmatrix7/ios_rule_script（GPL-2.0）
+# 参考：luestr/ShuntRules 的合并方式，将域名规则与关键词/USER-AGENT/IP 规则合并为一份文件
+# 规则总数：19
+#############################################
+
+DOMAIN-SUFFIX,avstar01.me
+DOMAIN-SUFFIX,avstar02.me
+DOMAIN-SUFFIX,avstar03.me
+DOMAIN-SUFFIX,avstar04.com
+DOMAIN-SUFFIX,avstar04.me
+DOMAIN-SUFFIX,avstar05.me
+DOMAIN-SUFFIX,avstar06.me
+DOMAIN-SUFFIX,avstar07.com
+DOMAIN-SUFFIX,avstar07.me
+DOMAIN-SUFFIX,avstar09.com
+DOMAIN-SUFFIX,avstar09.me
+DOMAIN-SUFFIX,avstar1.com
+DOMAIN-SUFFIX,avstar2.com
+DOMAIN-SUFFIX,avstar3.com
+DOMAIN-SUFFIX,avstar4.com
+DOMAIN-SUFFIX,avstar5.com
+DOMAIN-SUFFIX,avstar6.com
+DOMAIN-SUFFIX,avstar8.com
+DOMAIN-SUFFIX,avstar9.com
