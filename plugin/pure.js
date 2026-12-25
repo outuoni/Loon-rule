@@ -7,8 +7,8 @@ var node=null,group=null;
 try{var p=($environment&&$environment.params)||{};node=p.node||(p.nodeInfo&&p.nodeInfo.name)||null;group=p.policyGroup||null;}catch(e){}
 function get(url,cb){var o={url:url,timeout:10000};if(node)o.node=node;$httpClient.get(o,cb);}
 get("https://my.ippure.com/v1/info",function(e,r,d){
-  if(e||!d){$notification.post("纯净度检测","失败",String(e||"无响应"));$done();return;}
-  var j;try{j=JSON.parse(d);}catch(x){$notification.post("纯净度检测","解析失败",String(x));$done();return;}
+  if(e||!d){$done({title:"纯净度检测失败",content:String(e||"无响应")});return;}
+  var j;try{j=JSON.parse(d);}catch(x){$done({title:"纯净度检测失败",content:String(x)});return;}
   get("https://ipapi.co/json/",function(e2,r2,d2){
     var k={};try{k=JSON.parse(d2||"{}");}catch(x){}
     var pure=100-(j.fraudScore||0);
@@ -23,7 +23,6 @@ get("https://my.ippure.com/v1/info",function(e,r,d){
       "ASN：AS"+(j.asn||k.asn||"")+" "+(j.asOrganization||k.org||""),
       "ISP："+(k.org||j.asOrganization||"")
     ].filter(Boolean).join("\n");
-    $notification.post("纯净值 "+pure+" · "+grade,(node||"当前出口"),lines);
-    $done();
+    $done({title:"纯净值 "+pure+" · "+grade,content:lines});
   });
 });
