@@ -1,0 +1,10 @@
+#!name=IP检测
+#!desc=IP 纯净度检测站分流（策略导入时自选）
+DOMAIN-SUFFIX,ippure.com
+DOMAIN-SUFFIX,ip.net.coffee
+DOMAIN-SUFFIX,env.thop.ng
+DOMAIN-SUFFIX,ip.hotker.net
+DOMAIN-SUFFIX,ipure.dev
+DOMAIN-SUFFIX,ipinfo.io
+DOMAIN-SUFFIX,ipapi.co
+DOMAIN-SUFFIX,icanhazip.com
