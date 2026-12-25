@@ -6,4 +6,4 @@
 #!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/plugin/Pure.lpx
 
 [Script]
-纯净度检测 generic then script("https://raw.githubusercontent.com/outuoni/loon-rule/main/plugin/pure.js")
+纯净度检测 generic then script("https://raw.githubusercontent.com/outuoni/loon-rule/main/plugin/纯净度检测.js")
