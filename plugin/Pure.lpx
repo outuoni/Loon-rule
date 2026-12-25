@@ -1,7 +1,7 @@
 #!name=节点纯净检测
 #!desc=长按节点检测纯净值（100-IPPure风险，越高越干净），显示节点/位置/ASN/ISP等
 #!author=outuoni
-#!icon=https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Global.png
+#!icon=https://ippure.com/apple-touch-icon.png
 #!tag=检测,纯净度
 #!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/plugin/Pure.lpx
 
