@@ -4,6 +4,15 @@
 > 镜像日期：2026-12-22，上游 commit：`4eb469822dfe038ce18999ac90df42bb7e0efb6f`（2026-12-20）。
 > 本目录为静态镜像，不自动同步上游更新；插件内的图标与脚本引用仍指向原作者及第三方仓库。
 
+## 个人自建插件
+
+| 名称 | 说明 | 一键导入 |
+|:-----|:-----|:--------:|
+| 节点检测工具 | 入口落地、地理位置、节点解锁、节点纯净检测，长按节点使用 | [一键导入](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Foutuoni%2Floon-rule%2Fmain%2Fplugin%2FNodeTools.lpx) |
+| 代理链路检测 | 查看目标节点的代理走向 | [一键导入](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Foutuoni%2Floon-rule%2Fmain%2Fplugin%2FLinkCheck.lpx) |
+| 节点纯净检测 | 长按节点检测纯净值 | [一键导入](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Foutuoni%2Floon-rule%2Fmain%2Fplugin%2FPure.lpx) |
+| Loopback 回环 | 10.7.0.1 回环，需 Loon 3.5.3+ | [一键导入](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Foutuoni%2Floon-rule%2Fmain%2Fplugin%2FLoopback.lpx) |
+
 ## 合集插件
 
 | 序号 | 名称 | 一键导入 | Raw |
