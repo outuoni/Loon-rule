@@ -1,15 +1,10 @@
-/* 地理位置查询（Loon）长按节点运行 */
-var node=null,group=null;
-try{var p=($environment&&$environment.params)||{};node=p.node||(p.nodeInfo&&p.nodeInfo.name)||null;group=p.policyGroup||null;}catch(e){}
-function get(u,cb,n){n=n||0;var o={url:u,timeout:10000};if(node)o.node=node;$httpClient.get(o,function(e,r,d){if((e||!d)&&n<2){get(u,cb,n+1);return;}cb(e,r,d);});}
-get("https://ipwho.is/",function(e,r,d){
- var k={};try{k=JSON.parse(d||"{}");}catch(x){}
- if(!k.ip){$done({title:"地理位置查询失败",content:String(e||"无响应")});return;}
- var lines=["节点："+(node||"当前出口"),group?"策略组："+group:null,
- "出口IP："+k.ip,"国家："+(k.country||"")+" "+(k.country_code||""),
- "地区："+[k.region,k.city].filter(Boolean).join(" "),
- "经纬度："+(k.latitude||"")+", "+(k.longitude||""),
- "时区："+((k.timezone&&k.timezone.id)||""),"ASN："+((k.connection&&k.connection.asn)||"")+" "+((k.connection&&(k.connection.org||k.connection.isp))||""),
- "运营商："+((k.connection&&(k.connection.org||k.connection.isp))||"")].filter(Boolean).join("\n");
- $done({title:"地理位置 · "+(k.country||"")+" "+(k.city||""),content:lines});
-});
+var node=null,info=null,group=null;
+try{var p=($environment&&$environment.params)||{};node=p.node||null;info=p.nodeInfo||null;group=p.policyGroup||null;}catch(e){}
+function flag(cc){if(!cc||cc.length!=2)return "";cc=cc.toUpperCase();if(cc=="TW")cc="CN";return String.fromCodePoint(127397+cc.charCodeAt(0),127397+cc.charCodeAt(1));}
+function get(o,cb){o.timeout=o.timeout||10000;$httpClient.get(o,cb);}
+function done(t,lines){$done({title:t,htmlMessage:'<p style="text-align:center;font-family:-apple-system;font-size:large">'+lines.join("<br>")+"</p>"});}
+
+var o={url:"http://ip-api.com/json/?lang=zh-CN",timeout:10000};if(node)o.node=node;
+get(o,function(e,r,d){var j=null;try{j=JSON.parse(d);}catch(x){}
+ if(e||!j){done("地理位置查询",["🔴 查询超时"]);return;}
+ done("地理位置查询",["远端 IP: "+j.query,"ASN: "+(j.as||"-"),"机构: "+(j.org||"-"),"ISP: "+(j.isp||"-"),"地区: "+j.countryCode+" ⟦"+flag(j.countryCode)+"⟧ "+(j.country||""),"城市: "+(j.city||"-"),"省份: "+(j.regionName||"-"),"时区: "+(j.timezone||"-"),"经度: "+j.lon,"纬度: "+j.lat,"<b>节点</b> ➟ "+(node||"当前出口")]);});

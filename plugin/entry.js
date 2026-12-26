@@ -1,18 +1,21 @@
-/* 入口落地查询（Loon）长按节点运行：入口为节点服务器，落地为出口IP */
-var node=null,group=null,info={};
-try{var p=($environment&&$environment.params)||{};node=p.node||(p.nodeInfo&&p.nodeInfo.name)||null;group=p.policyGroup||null;info=p.nodeInfo||{};}catch(e){}
-function get(u,cb,n){n=n||0;var o={url:u,timeout:10000};if(node)o.node=node;$httpClient.get(o,function(e,r,d){if((e||!d)&&n<2){get(u,cb,n+1);return;}cb(e,r,d);});}
-var entry=info.server||info.host||info.address||info.hostname||"";
-var type=info.type||info.protocol||"";
-get("https://ipwho.is/",function(e,r,d){
- var k={};try{k=JSON.parse(d||"{}");}catch(x){}
- if(!k.ip){$done({title:"入口落地查询失败",content:String(e||"无响应")});return;}
- var lines=["节点："+(node||"当前出口"),group?"策略组："+group:null,
- type?"协议："+type:null,
- entry?"入口服务器："+entry:"入口服务器：未提供（订阅节点不显示）",
- "落地IP："+k.ip,
- "落地位置："+[k.country,k.region,k.city].filter(Boolean).join(" "),
- "落地ASN："+((k.connection&&k.connection.asn)||"")+" "+((k.connection&&(k.connection.org||k.connection.isp))||""),
- "时区："+((k.timezone&&k.timezone.id)||"")].filter(Boolean).join("\n");
- $done({title:"落地 · "+(k.country||"")+" "+(k.city||""),content:lines});
-});
+var node=null,info=null,group=null;
+try{var p=($environment&&$environment.params)||{};node=p.node||null;info=p.nodeInfo||null;group=p.policyGroup||null;}catch(e){}
+function flag(cc){if(!cc||cc.length!=2)return "";cc=cc.toUpperCase();if(cc=="TW")cc="CN";return String.fromCodePoint(127397+cc.charCodeAt(0),127397+cc.charCodeAt(1));}
+function get(o,cb){o.timeout=o.timeout||10000;$httpClient.get(o,cb);}
+function done(t,lines){$done({title:t,htmlMessage:'<p style="text-align:center;font-family:-apple-system;font-size:large">'+lines.join("<br>")+"</p>"});}
+
+// 入口落地：入口 address + 落地出口 + 国内直连
+var out={};
+function ipapi(ip,viaNode,cb){var o={url:"http://ip-api.com/json/"+(ip?encodeURIComponent(ip):"")+"?lang=zh-CN",timeout:8000};if(viaNode&&node)o.node=node;get(o,function(e,r,d){var j=null;try{j=JSON.parse(d);}catch(x){}cb(j);});}
+var tasks=3;
+function fin(){if(--tasks>0)return;
+ var L=["<b>节点</b> ➟ "+(node||"当前出口")];if(info){if(info.type)L.push("协议: "+info.type+(info.tls?" TLS":""));if(info.port)L.push("端口: "+info.port);}try{if(typeof $network!=="undefined"){if($network.wifi&&$network.wifi.ssid)L.push("SSID: "+$network.wifi.ssid);if($network.v4&&$network.v4.primaryAddress)L.push("LAN: "+$network.v4.primaryAddress);}}catch(e){}
+ if(out.entry)L.push("入口: "+out.entry+(out.entryInfo?" "+flag(out.entryInfo.countryCode)+" "+[out.entryInfo.country,out.entryInfo.regionName,out.entryInfo.city].filter(Boolean).join(" "):""));
+ if(out.land)L.push("落地 IP: "+out.land.query+" "+flag(out.land.countryCode)+" "+[out.land.country,out.land.regionName,out.land.city].filter(Boolean).join(" "),"运营商: "+(out.land.isp||out.land.org||"-"));
+ if(out.cn)L.push("国内 IP: "+out.cn.query+" "+flag(out.cn.countryCode)+" "+[out.cn.country,out.cn.regionName,out.cn.city].filter(Boolean).join(" "));
+ done("入口落地查询",L);}
+var addr=info&&info.address;
+out.entry=addr||null;
+if(addr){ipapi(addr,false,function(j){out.entryInfo=j;fin();});}else{tasks--; }
+ipapi(null,true,function(j){out.land=j;fin();});
+ipapi(null,false,function(j){out.cn=j;fin();});
