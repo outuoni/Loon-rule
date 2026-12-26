@@ -12,6 +12,7 @@
 | 代理链路检测 | 查看目标节点的代理走向 | [一键导入](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Foutuoni%2Floon-rule%2Fmain%2Fplugin%2FLinkCheck.lpx) |
 | 节点纯净检测 | 长按节点检测纯净值 | [一键导入](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Foutuoni%2Floon-rule%2Fmain%2Fplugin%2FPure.lpx) |
 | Loopback 回环 | 10.7.0.1 回环，需 Loon 3.5.3+ | [一键导入](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Foutuoni%2Floon-rule%2Fmain%2Fplugin%2FLoopback.lpx) |
+| Sub-Store | 高级订阅管理工具，脚本与图标走自有仓库 | [一键导入](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Foutuoni%2Floon-rule%2Fmain%2Fplugin%2FSubStore.lpx) |
 
 ## 合集插件
 

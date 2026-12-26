@@ -1,0 +1,23 @@
+#!name=Sub-Store
+#!desc=高级订阅管理工具，定时任务默认为每天23点55分，可在插件设置中自定义。使用前请在本插件的详情页面为[PROXY]项分配代理策略。
+#!author=Peng-YM
+#!homepage=https://github.com/sub-store-org/Sub-Store
+#!icon=https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/SubStore.png
+#!openUrl=https://sub.store
+#!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/plugin/SubStore.lpx
+#!loon_version=3.5.1(998)
+#!tag=订阅,工具
+
+[Argument]
+cron = input,"55 23 * * *",tag=定时参数,desc=这里需要输入符合 CRON 表达式的参数
+
+[Rule]
+DOMAIN,sub-store.vercel.app,PROXY
+
+[Script]
+request if ${url} ~= /^https?:\/\/sub\.store\/((download)|api\/(preview|sync|(utils\/node-info)))/i then script("https://raw.githubusercontent.com/outuoni/loon-rule/main/plugin/substore-core.js") with tag="Sub-Store Core", timeout=120, requires_body=true
+request if ${url} ~= /^https?:\/\/sub\.store/i then script("https://raw.githubusercontent.com/outuoni/loon-rule/main/plugin/substore-simple.js") with tag="Sub-Store Simple", requires_body=true
+cron ${cron} then script("https://raw.githubusercontent.com/outuoni/loon-rule/main/plugin/substore-sync.js") with tag="Sub-Store Sync", timeout=120
+
+[MITM]
+hostname = sub.store
