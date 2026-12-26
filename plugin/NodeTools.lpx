@@ -8,5 +8,5 @@
 [Script]
 generic then script("https://raw.githubusercontent.com/outuoni/loon-rule/main/plugin/entry.js") with tag="入口落地查询"
 generic then script("https://raw.githubusercontent.com/outuoni/loon-rule/main/plugin/geo.js") with tag="地理位置查询"
-generic then script("https://raw.githubusercontent.com/outuoni/loon-rule/main/plugin/unlock.js") with tag="节点解锁查询"
+generic then script("https://kelee.one/Resource/JavaScript/Node_detection_tool/NodeUnlockDetection.js") with tag="节点解锁查询", img_url="play.circle.system", timeout=20
 generic then script("https://raw.githubusercontent.com/outuoni/loon-rule/main/plugin/pure.js") with tag="节点纯净检测"
