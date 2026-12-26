@@ -1,7 +1,7 @@
 #!name=代理链路检测
 #!desc=查看目标节点的代理走向，在插件列表中点击此插件上的链接查看使用方法。
 #!author=outuoni
-#!icon=https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Global.png
+#!icon=https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Pure.png
 #!tag=检测,链路
 #!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/plugin/LinkCheck.lpx
 
