@@ -13,7 +13,7 @@ function next(){
  var o={url:t[1],timeout:8000,headers:{"User-Agent":"Mozilla/5.0"}};if(node)o.node=node;
  $httpClient.get(o,function(e,r,d){
   var s=r&&r.status?r.status:0;
-  out.push([t[0],!e&&s>0&&s<500,s||"超时"]);next();
+  out.push([t[0],!e&&s>0&&s<400,s||"超时"]);next();
  });
 }
 next();
