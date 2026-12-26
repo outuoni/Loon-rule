@@ -1,0 +1,12 @@
+#!name=节点检测工具
+#!desc=适用于Loon的节点检测工具，可进行入口落地、地理位置、节点解锁、节点纯净度等查询。请在所有节点页面选择一个节点长按，出现菜单后进行测试。
+#!author=outuoni
+#!icon=https://raw.githubusercontent.com/outuoni/mini-icon/main/Color/Speedtest.png
+#!tag=检测,节点
+#!raw-url=https://raw.githubusercontent.com/outuoni/loon-rule/main/plugin/NodeTools.lpx
+
+[Script]
+generic then script("https://raw.githubusercontent.com/outuoni/loon-rule/main/plugin/entry.js") with tag="入口落地查询"
+generic then script("https://raw.githubusercontent.com/outuoni/loon-rule/main/plugin/geo.js") with tag="地理位置查询"
+generic then script("https://raw.githubusercontent.com/outuoni/loon-rule/main/plugin/unlock.js") with tag="节点解锁查询"
+generic then script("https://raw.githubusercontent.com/outuoni/loon-rule/main/plugin/pure.js") with tag="节点纯净检测"
