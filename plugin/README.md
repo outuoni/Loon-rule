@@ -14,6 +14,7 @@
 | Loopback 回环 | 10.7.0.1 回环，需 Loon 3.5.3+ | [一键导入](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Foutuoni%2Floon-rule%2Fmain%2Fplugin%2FLoopback.lpx) |
 | Sub-Store | 高级订阅管理工具，脚本与图标走自有仓库 | [一键导入](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Foutuoni%2Floon-rule%2Fmain%2Fplugin%2FSubStore.lpx) |
 | BoxJs | JavaScript数据管理器，脚本与图标走自有仓库 | [一键导入](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Foutuoni%2Floon-rule%2Fmain%2Fplugin%2FBoxJs.lpx) |
+| Script-Hub | Rewrite、Rule、JavaScript 资源转换，脚本与图标走自有仓库 | [一键导入](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Foutuoni%2Floon-rule%2Fmain%2Fplugin%2FScriptHub.lpx) |
 
 ## 合集插件
 
